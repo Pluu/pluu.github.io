@@ -8,7 +8,7 @@ categories:
 - Android
 ---
 
-Compose Animation **1.13.0**(2026년 11월 18일 릴리즈)에서 `CapturedAnimatedVisibility`가 새로 추가되고, `DeferredAnimatedVisibility`가 Stable로 승격되었다.
+Compose Animation **1.13.0**에서 `CapturedAnimatedVisibility`가 새로 추가되고, `DeferredAnimatedVisibility`가 Stable로 승격되었다.
 
 두 API는 모두 기존 AnimatedVisibility를 보완하지만, 해결하려는 문제가 서로 다르다.
 
